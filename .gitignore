@@ -1,4 +1,5 @@
 /node_modules/
+/out/
 /test/.classpath
 /test/.project
 /test/build/
